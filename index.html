@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>завдання 4 (варіант 7)</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #1F1F21; color: #FFFFFF; padding: 20px; }
+        .result { background: #2A2A2C; border: 2px solid #FFFFFF; padding: 20px; border-radius: 0; display: inline-block; }
+        .error { color: #B25A59; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <script>
+        // запит x
+        let xStr = prompt('введіть значення x:', '');
+        let x = parseFloat(xStr);
+        let y;
+
+        // перевірка на число
+        if (isNaN(x)) {
+            document.write('<div class="result error">помилка: введено не число.</div>');
+        } else {
+            // розрахунок за формулою 7 варіанту
+            if (x < 2) {
+                y = Math.cos(4 * x) - 5;
+            } else if (x === 2) {
+                y = Math.pow(x, 2) + 5 * x;
+            } else {
+                y = 3 - 2 * x;
+            }
+            
+            // виведення
+            document.write('<div class="result">');
+            document.write('<b>x = </b> ' + x + '<br><br>');
+            document.write('<b>y = </b> ' + y.toFixed(4));
+            document.write('</div>');
+        }
+    </script>
+</body>
+</html>
